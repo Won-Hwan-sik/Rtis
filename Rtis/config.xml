@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<RTISConfig>
+	<VENDORCODE>rh_asia</VENDORCODE>
+	<AESKEY>2KOERGE86Z8QZV2PZTzH8Q==</AESKEY>
+	<AESIV>Z3Nfcm1jX3Rlc3RfdGVzdA==</AESIV>
+	<SINTERFACEID>DEV</SINTERFACEID>
+	<AllbaroDB_conn>
+		<DataSource>192.1.1.46</DataSource>
+		<InitialCatalog>allbaro_test</InitialCatalog>
+		<UserID>Allbaromgr</UserID>
+		<Password>#Allbaro1</Password>
+	</AllbaroDB_conn>
+</RTISConfig>
